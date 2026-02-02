@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: admiring-saraswati-f43aa3415d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: admiring-saraswati-f43aa3415d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
